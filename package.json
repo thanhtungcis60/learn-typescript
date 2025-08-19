@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@types/node": "^24.3.0",
+    "ts-lib": "^0.0.5",
+    "ts-node": "^10.9.2"
+  },
+  "name": "learn-typescript",
+  "description": "npm i typescript ts-node ts-lib @types/node",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.1",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "keywords": [
+    "typescript"
+  ],
+  "author": "tungtt",
+  "license": "MIT"
+}
